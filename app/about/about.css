@@ -1,0 +1,72 @@
+/* General Styles */
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* Header Styles */
+h1, h2 {
+    text-align: center;
+    color: #333;
+}
+
+h2 {
+    margin-top: 2rem;
+}
+
+/* About Us Section */
+.about-us {
+    text-align: center;
+    padding: 40px 20px; 
+    margin-bottom: 2rem;
+}
+
+/* Mission & Vision */
+.mission, .vision {
+    padding: 20px; 
+    margin-bottom: 2rem;
+}
+
+/* Team Section */
+.our-team {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    margin: 20px 0;
+}
+
+.team-member { 
+    border-radius: 8px;
+    margin: 10px;
+    padding: 20px; 
+    text-align: center;
+    width: 200px;
+}
+
+.team-member img {
+    border-radius: 50%;
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+}
+
+/* Partner Section */
+.partners {
+    text-align: center;
+    margin-top: 40px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .team-member {
+        width: 100%;
+    }
+}

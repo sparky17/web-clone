@@ -1,0 +1,153 @@
+/* Base Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body.nav-open-scroll-lock {
+  overflow: hidden;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.75rem 1rem;
+  background-color: white;
+  position: relative;
+  z-index: 10;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Left: Logo */
+.logo-icon img {
+  width: 3rem;
+  height: 3rem;
+  object-fit: contain;
+}
+
+/* Center: Text */
+.logo-text-group {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  white-space: nowrap;
+}
+
+.skylink-aero-main-text {
+  font-size: 1.25rem;
+  font-weight: bold;
+  color: #111;
+}
+
+/* Right: Hamburger (mobile only) */
+.hamburger-icon {
+  display: inline-flex;
+  flex-direction: column;
+  gap: 4px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  z-index: 11;
+}
+
+.hamburger-icon span {
+  width: 22px;
+  height: 2px;
+  background-color: #000;
+  display: block;
+  border-radius: 2px;
+}
+
+.hidden-on-open {
+  display: none;
+}
+
+/* Mobile Nav Overlay */
+nav {
+  display: none;
+}
+
+.nav-open {
+  display: flex;
+  flex-direction: column;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: white;
+  z-index: 1000;
+  padding: 2rem 1.5rem;
+  overflow-y: auto;
+}
+
+nav a {
+  margin-bottom: 1rem;
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: #111;
+  text-decoration: none;
+}
+
+/* Close Button in Mobile Nav */
+.close-button {
+  background: none;
+  border: none;
+  font-size: 2rem;
+  margin-left: auto;
+  margin-bottom: 1rem;
+  cursor: pointer;
+}
+
+/* ------------------------------ */
+/* Desktop View: Top Navbar      */
+/* ------------------------------ */
+@media (min-width: 1024px) {
+  .header {
+    position: relative;
+    justify-content: space-between;
+    height: auto;
+  }
+
+  .logo-text-group {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  .hamburger-icon {
+    display: none;
+  }
+
+  nav {
+    display: flex !important;
+    flex-direction: row;
+    gap: 1rem;
+    position: static;
+    background: none;
+    width: auto;
+    padding: 0;
+    height: auto;
+  }
+
+  nav a {
+    font-size: 1rem;
+    font-weight: 500;
+    color: #111;
+    margin: 0;
+    text-decoration: none;
+    padding: 0.5rem 0.75rem;
+    border-radius: 4px;
+    transition: background 0.2s ease;
+  }
+
+  nav a:hover {
+    background-color: #f2f2f2;
+  }
+
+  .close-button {
+    display: none;
+  }
+}
